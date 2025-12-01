@@ -1,0 +1,9 @@
+{
+  "name": "OmniMind AI",
+  "description": "A legendary, premium AI workspace integrating Gemini 3 Pro, Veo, and Live API for text, voice, video, and analysis.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
